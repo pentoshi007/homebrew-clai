@@ -1,26 +1,26 @@
 class Clai < Formula
   desc "Cross-platform terminal AI assistant with ask and agent modes"
   homepage "https://github.com/pentoshi007/clai"
-  version "5.16.0"
+  version "5.16.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://downloads.clai.aniketpandey.website/v#{version}/clai-bun-darwin-arm64"
-      sha256 "c5bbfd48041982b784765f5b096f10a88dab84ee19a98a6f3487e2c6873ad739"
+      sha256 "59d3fc570506f290694c2822f93efb8c0bfe449c36d0d8de67a7b0ce8315a38e"
     else
       url "https://downloads.clai.aniketpandey.website/v#{version}/clai-bun-darwin-x64"
-      sha256 "3f01b954e51569272061ea96652bf3a760d65a24aa918dff5fd847158309c7f3"
+      sha256 "ec7f4d7c6c449b7182e711053bc7fe4264fbbd10fa969fd744437b16c765dc1d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://downloads.clai.aniketpandey.website/v#{version}/clai-bun-linux-arm64"
-      sha256 "7b193f1cc56608ef7cc884cabdee28efda6a08dfb97f3aa53ae41e3d45691c1f"
+      sha256 "db8eea96ed1c276d69f2d8e2e3a2d1f7c655d723e7343401a77e92d838ad47bb"
     else
       url "https://downloads.clai.aniketpandey.website/v#{version}/clai-bun-linux-x64"
-      sha256 "1274f5acdc4182f3ce21031fa65baed2360d130d3dcad51a85015c7d78856475"
+      sha256 "6a68c1b4e77462f532f96558e1ac06087951173dee856d15a36f86c0dba05f75"
     end
   end
 
